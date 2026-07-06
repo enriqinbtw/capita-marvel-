@@ -1,0 +1,30 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+background: linear-gradient(45deg, #d41e31, #491f8f);
+}
+
+.container {
+overflow: hidden;
+border-radius: 20px;
+}
+
+.container img {
+width: 350px;
+border-radius: 20px;
+cursor: pointer;
+transition: all 0.5s ease;
+}
+
+.container img:hover {
+transform: scale(1.1);
+box-shadow: 0 0 30px rgba(255, 255, 255, 0.8);
+}
